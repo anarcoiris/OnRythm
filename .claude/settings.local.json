@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -Command \"Get-ChildItem ''C:\\Users\\aladin\\Documents\\Flutter Projects\\metronome\\server'' | Select-Object Name\")",
+      "Bash(powershell:*)",
+      "Bash(\"C:\\Users\\aladin\\Flutter\\bin\\flutter.bat\" create --platforms=windows .)",
+      "Bash(\"C:\\Users\\aladin\\Flutter\\bin\\flutter.bat\" config --list)",
+      "Bash(\"C:\\Users\\aladin\\Flutter\\bin\\flutter.bat\" config --enable-windows-desktop)",
+      "Bash(\"C:\\Users\\aladin\\Flutter\\bin\\flutter.bat\" pub get)",
+      "Bash(\"C:\\Users\\aladin\\Flutter\\bin\\flutter.bat\" build windows --verbose)",
+      "Bash(\"C:\\Users\\aladin\\Flutter\\bin\\flutter.bat\" build apk --release)",
+      "Bash(\"C:\\Users\\aladin\\Flutter\\bin\\flutter.bat\" pub outdated)",
+      "Bash(\"C:\\Users\\aladin\\Flutter\\bin\\flutter.bat\" clean)",
+      "Bash(\"C:\\Users\\aladin\\Flutter\\bin\\flutter.bat\" build windows --release)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

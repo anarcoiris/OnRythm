@@ -1,0 +1,16 @@
+name: metronome_signaling_server
+description: Signaling server for metronome app
+version: 1.0.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  shelf: ^1.4.0
+  shelf_web_socket: ^2.0.0
+  shelf_router: ^1.1.4
+  shelf_cors_headers: ^1.0.0
+
+dev_dependencies:
+  dart_test: any
+
